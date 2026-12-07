@@ -1,6 +1,6 @@
-## Applied AI Solutions for Business and Technology
+# Applied AI Solutions for Business and Technology
 
-### Student Name: Sharukh Ahamed Shaik
+**Student Name: Sharukh Ahamed Shaik**<br>
 
 ## Introduction
 
@@ -11,13 +11,14 @@ The portfolio reflects my learning experiences during the Applied AI Solutions f
 ### What I learned in all modules
 
 I learned a lot of different machine learning algorithms, methodologies, and their applications throughout this course. All the modules helped me to gain an understanding of the artificial intelligence and data science.<br>
-. Machine Learning Review: Learned basic concepts of machine learning, supervised learning, unsupervised learning, and machine learning development lifecycle.<br>
-. Classification: Understood how classification algorithms predict categorical results and how to measure the performance of classification algorithms using the appropriate metrics.<br>
-. Support Vector Machines (SVM): Discussed the use of support vector machines to learn optimal separating hyperplanes and its application to complex classification problems.<br>
-. Decision Trees: Learned how to use tree models to make predictions using structured decision rules, and how complex models can impact performance.<br>
-. Data Pre-processing: Comprehended the concept of data pre-processing and appreciate the use of various techniques to reduce data complexity while retaining the most significant information.<br>
-. Understood various aspects of artificial neural networks (ANN), such as network architectures, activation functions, training of models and learning complex patterns.<br>
-. Natural Language Processing (NLP): Learned how to work with natural language data and find useful information out of it.<br>
+
+- Machine Learning Review: Learned basic concepts of machine learning, supervised learning, unsupervised learning, and machine learning development lifecycle.<br>
+- Classification: Understood how classification algorithms predict categorical results and how to measure the performance of classification algorithms using the appropriate metrics.<br>
+- Support Vector Machines (SVM): Discussed the use of support vector machines to learn optimal separating hyperplanes and its application to complex classification problems.<br>
+- Decision Trees: Learned how to use tree models to make predictions using structured decision rules, and how complex models can impact performance.<br>
+- Data Pre-processing: Comprehended the concept of data pre-processing and appreciate the use of various techniques to reduce data complexity while retaining the most significant information.<br>
+- Understood various aspects of artificial neural networks (ANN), such as network architectures, activation functions, training of models and learning complex patterns.<br>
+- Natural Language Processing (NLP): Learned how to work with natural language data and find useful information out of it.<br>
 
 The modules had a great influence on me realizing the need to make the right choice of algorithm based on the nature of the data and the nature of the application problem at stake.<br>
 
@@ -25,17 +26,18 @@ The modules had a great influence on me realizing the need to make the right cho
 
 During the classes, I acquired technical, analytical, and problem-solving abilities which are crucial for any project in AI and machine learning.<br>
 I learned a lot, such as the following key skills:<br>
-. Python Programming: Implementing machine learning algorithms and data analysis using Python.<br>
-. Data Pre-processing: Data cleaning, dealing with missing data, encoding / transforming categorical variables and scaling numerical variables.<br>
-. Exploratory Data Analysis: Looking for patterns, relationships, trends and inconsistencies in datasets.<br>
-. Data Visualization: Showing data and model performance in meaningful charts and graphical displays.<br>
-. Machine Learning Model Development: Knowledge of how to build, train, and test machine learning models.<br>
-. Model Evaluation: Understanding and interpreting accuracy, precision, recall, F1-score, and confusion matrices.<br>
-. Hyperparameter Tuning: Parameters that affect the model performance and methods to optimize it.<br>
-. Feature Engineering: Identifying relevant features and unnecessary data complexity reduction.<br>
-. Deep Learning and NLP: Basics and basics of working with unstructured text data using neural networks.<br>
-. Critical Thinking and Problem-Solving: Structured problem solving strategies for analysis, solution and results.<br>
-. Technical Documentation: Organize, present technical results professionally and in a systematic way for machine learning projects.<br>
+
+- Python Programming: Implementing machine learning algorithms and data analysis using Python.<br>
+- Data Pre-processing: Data cleaning, dealing with missing data, encoding / transforming categorical variables and scaling numerical variables.<br>
+- Exploratory Data Analysis: Looking for patterns, relationships, trends and inconsistencies in datasets.<br>
+- Data Visualization: Showing data and model performance in meaningful charts and graphical displays.<br>
+- Machine Learning Model Development: Knowledge of how to build, train, and test machine learning models.<br>
+- Model Evaluation: Understanding and interpreting accuracy, precision, recall, F1-score, and confusion matrices.<br>
+- Hyperparameter Tuning: Parameters that affect the model performance and methods to optimize it.<br>
+- Feature Engineering: Identifying relevant features and unnecessary data complexity reduction.<br>
+- Deep Learning and NLP: Basics and basics of working with unstructured text data using neural networks.<br>
+- Critical Thinking and Problem-Solving: Structured problem solving strategies for analysis, solution and results.<br>
+- Technical Documentation: Organize, present technical results professionally and in a systematic way for machine learning projects.<br>
 
 The skills have enhanced my confidence in dealing with datasets, building machine learning solutions and understanding the link between technical outcomes and business goals.<br>
 
@@ -44,14 +46,15 @@ The skills have enhanced my confidence in dealing with datasets, building machin
 I think the hands on projects that I've worked on throughout this course have given me a solid base to solve practical machine learning problems. They have assisted me in the aspect of converting theories into a feasible solution that can be used to achieve business goals.<br>
 
 The machine learning aspects discussed in this course can be used for any of the following scenarios:<br>
-. Customer Churn Prediction: Customer identification of those customers who are likely to churn.<br>
-. Fraud Detection: Identifying suspicious behaviour or transactions.<br>
-. Customer Segmentation: Segments of customers to be identified for targeted marketing.<br>
-. Business Decision Making: Making decisions with interpretable machine learning models.<br>
-. Predictive Analytics: Examination of past data to uncover patterns and make forecasts.<br>
-. Customer Review & Feedback Analysis: Analysing customer reviews and feedback using NLP.<br>
-. Business Process Automation (BPA): Using AI to enhance workflow efficiency and minimize repetitive tasks.<br>
-. High-Dimensional Data Analysis: Discussing data that is complex and how it can be simplified to improve computational efficiency and model performance.<br>
+
+- Customer Churn Prediction: Customer identification of those customers who are likely to churn.<br>
+- Fraud Detection: Identifying suspicious behaviour or transactions.<br>
+- Customer Segmentation: Segments of customers to be identified for targeted marketing.<br>
+- Business Decision Making: Making decisions with interpretable machine learning models.<br>
+- Predictive Analytics: Examination of past data to uncover patterns and make forecasts.<br>
+- Customer Review & Feedback Analysis: Analysing customer reviews and feedback using NLP.<br>
+- Business Process Automation (BPA): Using AI to enhance workflow efficiency and minimize repetitive tasks.<br>
+- High-Dimensional Data Analysis: Discussing data that is complex and how it can be simplified to improve computational efficiency and model performance.<br>
 
 In these projects, gained a better understanding of End-to-End Machine Learning process, which involves data collection, data preparation, model selection, model training, model evaluation, and model interpretation. This experience has equipped me with the perspective to tackle real-world problems with a data-centric lens, leveraging and balancing model performance, reliability, efficiency, interpretability, and responsible AI practices. It also offers a great base for pursuing career paths in AI, machine learning, data science and business analytics.<br>
 
@@ -70,8 +73,9 @@ Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br
 
 ## Link to the Project Notebooks
-https://drive.google.com/drive/folders/1agxQdNQZLGfS77GFmoac9zrMOMmlo8KC
+
+https://drive.google.com/drive/folders/1agxQdNQZLGfS77GFmoac9zrMOMmlo8KC<br>
 
 ## Conclusion
 
-The Applied AI Solutions for Business and Technology course has been successful and has enhanced my skills and knowledge of AI, machine learning, and their applications. I learned technical knowledge, analytical thinking, problem solving skills, and experience with different machine learning techniques in the completion of seven hands-on projects. This portfolio showcases my academic journey, hands-on experience, and dedication to honing my skills in AI and Data Science. It illustrates my grasp of the value of machine learning in addressing complex challenges, uncovering valuable insights, and driving business innovation. My next step is to continue building my expertise in sophisticated machine learning algorithms, deep learning, deployment of models, and ethical AI practices. I want to use the information and skills acquired during this course in future academic studies, career and in the real world of business. This portfolio is a testament to my accomplishments and a stepping stone to furthering my career in the dynamic landscape of AI and machine learning.
+The Applied AI Solutions for Business and Technology course has been successful and has enhanced my skills and knowledge of AI, machine learning, and their applications. I learned technical knowledge, analytical thinking, problem solving skills, and experience with different machine learning techniques in the completion of seven hands-on projects. This portfolio showcases my academic journey, hands-on experience, and dedication to honing my skills in AI and Data Science. It illustrates my grasp of the value of machine learning in addressing complex challenges, uncovering valuable insights, and driving business innovation. My next step is to continue building my expertise in sophisticated machine learning algorithms, deep learning, deployment of models, and ethical AI practices. I want to use the information and skills acquired during this course in future academic studies, career and in the real world of business. This portfolio is a testament to my accomplishments and a stepping stone to furthering my career in the dynamic landscape of AI and machine learning.<br>
