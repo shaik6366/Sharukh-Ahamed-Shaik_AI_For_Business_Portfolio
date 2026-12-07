@@ -28,7 +28,7 @@ I learned a lot, such as the following key skills:<br>
 -Python Programming: Implementing machine learning algorithms and data analysis using Python.<br>
 -Data Preprocessing: Data cleaning, dealing with missing data, encoding / transforming categorical variables and scaling numerical variables.<br>
 -Exploratory Data Analysis: Looking for patterns, relationships, trends and inconsistencies in datasets.<br>
--Data Visualization: Showing data and model performance in meaningful charts and graphical displays<br>.
+-Data Visualization: Showing data and model performance in meaningful charts and graphical displays.<br>
 -Machine Learning Model Development: Knowledge of how to build, train, and test machine learning models.<br>
 -Model Evaluation: Understanding and interpreting accuracy, precision, recall, F1-score, and confusion matrices.<br>
 -Hyperparameter Tuning: Parameters that affect the model performance and methods to optimize it.<br>
